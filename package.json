@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
@@ -25,9 +25,7 @@
     "yup": "^1.4.0"
   },
   "devDependencies": {
-
     "@types/cors": "^2.8.17",
-
     "@types/mongodb": "^4.0.7",
     "@types/node": "^20",
     "@types/react": "^18",
